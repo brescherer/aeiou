@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 36 33% 97%;
+    --foreground: 24 10% 15%;
+
+    --card: 36 30% 95%;
+    --card-foreground: 24 10% 15%;
+
+    --popover: 36 33% 97%;
+    --popover-foreground: 24 10% 15%;
+
+    --primary: 32 80% 45%;
+    --primary-foreground: 36 33% 97%;
+
+    --secondary: 36 20% 90%;
+    --secondary-foreground: 24 10% 25%;
+
+    --muted: 36 15% 92%;
+    --muted-foreground: 24 8% 50%;
+
+    --accent: 32 70% 50%;
+    --accent-foreground: 36 33% 97%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 36 33% 97%;
+
+    --border: 32 15% 88%;
+    --input: 32 15% 88%;
+    --ring: 32 80% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 36 30% 95%;
+    --sidebar-foreground: 24 10% 15%;
+    --sidebar-primary: 32 80% 45%;
+    --sidebar-primary-foreground: 36 33% 97%;
+    --sidebar-accent: 36 20% 90%;
+    --sidebar-accent-foreground: 24 10% 25%;
+    --sidebar-border: 32 15% 88%;
+    --sidebar-ring: 32 80% 45%;
+
+    --font-heading: 'Merriweather', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+
+    --shadow-soft: 0 2px 8px -2px hsl(24 10% 15% / 0.08);
+    --shadow-card: 0 4px 16px -4px hsl(24 10% 15% / 0.1);
+    --shadow-elevated: 0 8px 30px -8px hsl(24 10% 15% / 0.12);
+  }
+
+  .dark {
+    --background: 24 10% 10%;
+    --foreground: 36 20% 90%;
+
+    --card: 24 10% 13%;
+    --card-foreground: 36 20% 90%;
+
+    --popover: 24 10% 13%;
+    --popover-foreground: 36 20% 90%;
+
+    --primary: 32 80% 50%;
+    --primary-foreground: 24 10% 10%;
+
+    --secondary: 24 8% 18%;
+    --secondary-foreground: 36 20% 85%;
+
+    --muted: 24 8% 18%;
+    --muted-foreground: 36 10% 55%;
+
+    --accent: 32 70% 55%;
+    --accent-foreground: 24 10% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 36 20% 90%;
+
+    --border: 24 8% 20%;
+    --input: 24 8% 20%;
+    --ring: 32 80% 50%;
+
+    --sidebar-background: 24 10% 10%;
+    --sidebar-foreground: 36 20% 90%;
+    --sidebar-primary: 32 80% 50%;
+    --sidebar-primary-foreground: 24 10% 10%;
+    --sidebar-accent: 24 8% 18%;
+    --sidebar-accent-foreground: 36 20% 85%;
+    --sidebar-border: 24 8% 20%;
+    --sidebar-ring: 32 80% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+}
